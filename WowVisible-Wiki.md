@@ -3,7 +3,7 @@
 [SEO service provider Philippines](https://www.wowvisible.com/seo-services-philippines/) — that’s what WowVisible is known for. 🚀
 We help businesses of all sizes boost their visibility online and grow through sustainable digital marketing strategies.
 
-## 🌟 [About WowVisible](https://www.wowvisible.com/seo-services-philippines/)
+## 🌟 About WowVisible
 
 WowVisible is a trusted digital marketing agency helping brands build long-term online success.
 Our tagline says it all: “Feel the Wow!” ✨
